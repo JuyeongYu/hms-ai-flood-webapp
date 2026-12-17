@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.idea/
+.venv/
+*.log
+cloudflared.exe
+# 중간자료·결과는 올리지 않음(웹앱이 다시 만듦)
+/data/
+/results/

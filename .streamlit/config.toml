@@ -1,0 +1,17 @@
+# 웹앱 화면 테마 (색·글꼴·모서리). 지우면 Streamlit 기본 디자인으로 돌아갑니다.
+[theme]
+base = "light"
+primaryColor = "#1D5FA8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FA"
+textColor = "#1E293B"
+font = "sans serif"
+baseRadius = "medium"
+borderColor = "#DCE3EC"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#0F2A47"
+secondaryBackgroundColor = "#173A60"
+textColor = "#E6EDF5"
+borderColor = "#24496F"

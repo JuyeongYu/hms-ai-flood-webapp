@@ -1,0 +1,11 @@
+streamlit>=1.50
+pandas>=2.0
+numpy
+plotly
+scikit-learn
+scipy
+openpyxl
+hecdss
+matplotlib   # 결과보고서 Word(DOCX)에 그래프 넣기
+# LSTM: 1_설치.bat이 CPU용 PyTorch를 따로 설치합니다
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
