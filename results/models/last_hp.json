@@ -1,0 +1,1 @@
+{"kind": "LSTM", "lookback": 24, "lead": 3, "hidden": 64, "layers": 1, "epochs": 150, "batch": 256, "lr": 0.001, "val_ratio": 0.2, "norm": "표준화(z-score)", "w_peak": true, "patience": 100, "n_ens": 3}

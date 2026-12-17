@@ -1,0 +1,2 @@
+﻿시각,지점,학습자료,lookback,lead,hidden,layers,epochs,batch,lr,val_ratio,norm,w_peak,patience,n_ens,검증NSE_관측+시나리오,검증NSE_관측만,비고
+2026-12-16 21:11,2004635,"관측+시나리오,관측만",24,3,64,1,150,256,0.001,0.2,표준화(z-score),True,100,3,0.994,0.992,자동최적화: S2A ×1.2~1.6

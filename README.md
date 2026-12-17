@@ -24,10 +24,12 @@
 - **관측자료**(`input/수위` 18개 파일, `input/강우` 39개 파일): 홍수통제소 홈페이지에서 내려받은 10분 자료(CSV) 원본. 수위 7곳, 강우 13곳
 - **설정표**(`input/*.csv`): 지점정보, 티센계수, 영점표고, 수위유량곡선, 확률강우, 유역매개변수, 시간분포
 
-- **실행 결과**(`docs/results`): 자동 최적화(2026-12-16) 결과 — 결과보고서 [report.html](docs/results/report.html)·[report.docx](docs/results/report.docx), HMS 보정표(`calibration.csv`, `calib_grid.csv`), 시나리오 조합 선택표(`auto_select.csv`), 최적화 요약(`auto_summary.json`), 실행 기록(`auto_log.txt`), 2023년 예측값(`pred_last.csv`)
+- **웹앱 결과 전체**(`results/`): 자동 최적화(2026-12-16) 뒤의 웹앱 상태 그대로 — HMS 보정값(`params.json`)과 사상별 수문곡선, 이상치 수정 기록(`qc/`), 시나리오 57개(`scenarios/`), 학습 모형(`models/`, LSTM 앙상블), 학습 설정(`train_cfg.json`), 2023년 예측(`pred_last.*`), 결과보고서. 받아서 실행하면 3~8번 화면에서 최적화 결과를 바로 볼 수 있습니다
+- **결과 요약본**(`docs/results`): 위 결과 중 보고 볼 파일만 모은 것 — 결과보고서 [report.html](docs/results/report.html)·[report.docx](docs/results/report.docx), HMS 보정표(`calibration.csv`, `calib_grid.csv`), 시나리오 조합 선택표(`auto_select.csv`), 최적화 요약(`auto_summary.json`), 실행 기록(`auto_log.txt`), 2023년 예측값(`pred_last.csv`)
 
 ## 저장소에 없는 것
-- **`data/`, `results/`**: 웹앱이 만드는 중간자료와 전체 결과(시나리오 57개·학습 모델 등). 웹앱을 실행하면 다시 만들어집니다
+- **`data/`**: `input`에서 만드는 중간자료(1시간 자료 등). 다시 계산하려면 1 자료관리 → 2 자료검토의 **검토 완료 · 1시간 자료 만들기**를 먼저 누르세요(이상치 수정은 `results/qc`에 있어 같은 자료가 만들어집니다)
+- **`results/보관_*`**: 이전 실행 결과를 옮겨 둔 백업 폴더
 - **`cloudflared.exe`**: 외부 접속이 필요할 때 1절 링크에서 받습니다.
 - **HEC-HMS 프로젝트**: 3번 화면에서 새로 만듭니다(6절). `input/설정.json`의 경로는 작성자 PC 기준이니 화면에서 다시 지정하세요.
 
